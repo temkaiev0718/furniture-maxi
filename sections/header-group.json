@@ -1,0 +1,56 @@
+{
+  "name": "t:sections.header.name",
+  "type": "header",
+  "sections": {
+    "announcement_bar_4xJxAG": {
+      "type": "announcement-bar",
+      "blocks": {
+        "announcement_bar_LtkLzX": {
+          "type": "announcement_bar",
+          "settings": {
+            "text": "Upgrade Your Home. Save 10% Today with code : EXTRA10",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "announcement_bar_LtkLzX"
+      ],
+      "name": "t:sections.announcement-bar.name",
+      "settings": {
+        "color_scheme": "",
+        "content_width": 30,
+        "autoplay": true,
+        "autoplay_speed": 5,
+        "padding_top": 12,
+        "padding_bottom": 12
+      }
+    },
+    "header": {
+      "type": "header",
+      "settings": {
+        "container": "fixed",
+        "color_scheme": "scheme-1",
+        "menu": "main-menu",
+        "menu_mobile": "",
+        "header_layout": "left-center",
+        "sticky_header": "always",
+        "menu_trigger": "hover",
+        "show_sperator_line": true,
+        "hide_sperator_on_pages": "index",
+        "enable_transparent_header": false,
+        "transparent_header_color": "#ffffff",
+        "logo_mobile_position": "center",
+        "show_social_media_icons": true,
+        "enable_language_selector": false,
+        "enable_country_selector": true,
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    }
+  },
+  "order": [
+    "announcement_bar_4xJxAG",
+    "header"
+  ]
+}

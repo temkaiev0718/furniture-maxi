@@ -1,0 +1,327 @@
+{
+  "sections": {
+    "slideshow_E7drw9": {
+      "type": "slideshow",
+      "blocks": {
+        "video_cnMtmz": {
+          "type": "video",
+          "settings": {
+            "color_scheme": "scheme-8",
+            "video": "shopify:\/\/files\/videos\/no logo brand video (1).mp4",
+            "video_url": "https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc",
+            "video_description": "",
+            "image_overlay_opacity": 0,
+            "content_position": "middle-center",
+            "text_alignment": "center",
+            "title": "BEAUTIFUL HOMES",
+            "heading_size": "hd1",
+            "subheading": "",
+            "description": "<p>should be accessible to everyone<\/p>",
+            "description_size": "text-base",
+            "button_label": "Explore Now",
+            "button_link": "shopify:\/\/collections\/all",
+            "button_style": "btn--primary"
+          }
+        }
+      },
+      "block_order": [
+        "video_cnMtmz"
+      ],
+      "name": "t:sections.slideshow.name",
+      "settings": {
+        "container": "full",
+        "layout": "standard",
+        "slide_height": "large",
+        "show_dots": true,
+        "autoplay": false,
+        "autoplay_delay": 3,
+        "controls_position": "bottom",
+        "show_text_below": false,
+        "text_alignment_mobile": "center",
+        "accessibility_info": "Slideshow about our brand",
+        "custom_class": ""
+      }
+    },
+    "custom_liquid_dyU6LJ": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<p style=\"text-align: center;\">RENOVATE YOUR HOME<\/p>\n\n<h1 style=\"text-align: center;\">The right dose of inspiration<br>JUST FOR YOU<\/h1>",
+        "color_scheme": "scheme-3",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "custom_class": ""
+      }
+    },
+    "custom_content_dxQmWd": {
+      "type": "custom-content",
+      "blocks": {
+        "collection_card_KMyUUr": {
+          "type": "collection_card",
+          "settings": {
+            "card_color_inherited": false,
+            "card_style": "",
+            "collection": "sofas",
+            "image": "shopify:\/\/shop_images\/ConvertOut-Resized-Sofas_a4b8c90f-30b6-4816-8bdc-c0ac34c661a5.jpg",
+            "image_ratio": "adapt",
+            "card_width": "full",
+            "width": "50%",
+            "alignment": "center",
+            "block_custom_class": ""
+          }
+        },
+        "collection_card_yBUKKF": {
+          "type": "collection_card",
+          "settings": {
+            "card_color_inherited": false,
+            "card_style": "",
+            "collection": "all-outdoor-living-range",
+            "image": "shopify:\/\/shop_images\/converted.gif",
+            "image_ratio": "adapt",
+            "card_width": "full",
+            "width": "50%",
+            "alignment": "center",
+            "block_custom_class": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_card_KMyUUr",
+        "collection_card_yBUKKF"
+      ],
+      "custom_css": [
+        ".card-media--large .content-overlay {--child-margin-top: 2rem; --padding-y: 3rem; --padding-x: 3rem;}",
+        "@media (max-width: 767px) {.card-media--large .content-overlay {--padding-y: 3rem; --padding-x: 2rem; }}",
+        "@media (min-width: 1280px) {.card-media--large .content-overlay {--child-margin-top: 3rem; --padding-y: 5rem; --padding-x: 3rem; }}"
+      ],
+      "settings": {
+        "container": "fixed",
+        "color_scheme": "scheme-3",
+        "enable_sticky_column": false,
+        "heading": "",
+        "heading_size": "h1",
+        "heading_highlight_style": "none",
+        "subheading": "",
+        "description": "",
+        "column_gap": "medium",
+        "row_gap": "large",
+        "swipe_on_mobile": false,
+        "columns_mobile": "1",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "show_section_divider": false,
+        "divider_width": "fixed",
+        "custom_class": ""
+      }
+    },
+    "product_tabs_zxhJhx": {
+      "type": "product-tabs",
+      "blocks": {
+        "tab_yRKmqL": {
+          "type": "tab",
+          "settings": {
+            "title": "",
+            "collection": "all-outdoor-living-range"
+          }
+        },
+        "tab_G9kqtk": {
+          "type": "tab",
+          "settings": {
+            "title": "",
+            "collection": "sofas"
+          }
+        },
+        "tab_BJPxGb": {
+          "type": "tab",
+          "settings": {
+            "title": "",
+            "collection": "beds-1"
+          }
+        },
+        "tab_dm3qRd": {
+          "type": "tab",
+          "settings": {
+            "title": "",
+            "collection": "dining-sets"
+          }
+        },
+        "tab_mLR6c4": {
+          "type": "tab",
+          "settings": {
+            "title": "",
+            "collection": "lockers"
+          }
+        }
+      },
+      "block_order": [
+        "tab_yRKmqL",
+        "tab_G9kqtk",
+        "tab_BJPxGb",
+        "tab_dm3qRd",
+        "tab_mLR6c4"
+      ],
+      "name": "t:sections.product-tabs.presets.name",
+      "settings": {
+        "color_scheme": "scheme-3",
+        "header_layout": "horizontal",
+        "heading": "Our picks for you",
+        "heading_size": "h1",
+        "heading_highlight_style": "none",
+        "limit": 8,
+        "columns": 4,
+        "column_gap": "medium",
+        "row_gap": "inherit",
+        "grid_layout": "standard",
+        "pcard_image_ratio": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": true,
+        "show_all_button_on_top": false,
+        "button_label": "",
+        "button_link": "",
+        "button_style": "btn--primary",
+        "tabs_nav_style": "design-1",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "show_section_divider": false,
+        "divider_width": "fixed",
+        "custom_class": ""
+      }
+    },
+    "collection_list_BYGPwQ": {
+      "type": "collection-list",
+      "blocks": {
+        "featured_collection_Vezq6m": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "all-outdoor-living-range",
+            "image": "shopify:\/\/shop_images\/Outdoor_Category_Image.png",
+            "title": "Outdoor Living",
+            "description": ""
+          }
+        },
+        "featured_collection_pWNApM": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "armchairs-accent-chairs",
+            "image": "shopify:\/\/shop_images\/Armchair.jpg",
+            "title": "Armchairs & Accents",
+            "description": ""
+          }
+        },
+        "featured_collection_kXbzGT": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "beds-1",
+            "image": "shopify:\/\/shop_images\/Beds.jpg",
+            "title": "",
+            "description": ""
+          }
+        },
+        "featured_collection_JBVgF4": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "bedroom-furniture",
+            "image": "shopify:\/\/shop_images\/Bedroom_Sets.jpg",
+            "title": "",
+            "description": ""
+          }
+        },
+        "featured_collection_crLrTa": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "dining-sets",
+            "image": "shopify:\/\/shop_images\/1_1_1_2152d05e-c8e3-4372-9b59-485ae3a80738.jpg",
+            "title": "",
+            "description": ""
+          }
+        }
+      },
+      "block_order": [
+        "featured_collection_Vezq6m",
+        "featured_collection_pWNApM",
+        "featured_collection_kXbzGT",
+        "featured_collection_JBVgF4",
+        "featured_collection_crLrTa"
+      ],
+      "name": "t:sections.collection-list.name",
+      "settings": {
+        "color_scheme": "",
+        "layout": "standard",
+        "subheading": "",
+        "heading": "Popular Categories",
+        "heading_size": "h1",
+        "heading_highlight_style": "none",
+        "description": "",
+        "text_size": "text-base",
+        "card_color_inherited": false,
+        "show_product_count": true,
+        "show_icon": true,
+        "card_style": "",
+        "card_image_ratio": "1\/1",
+        "content_alignment": "left",
+        "columns_desktop": 4,
+        "column_gap": "medium",
+        "row_gap": "medium",
+        "enable_slider": true,
+        "columns_mobile": "1",
+        "swipe_on_mobile": true,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "show_section_divider": false,
+        "divider_width": "fixed",
+        "custom_class": ""
+      }
+    },
+    "video_with_text_P4RaYz": {
+      "type": "video-with-text",
+      "blocks": {
+        "heading_YUi3Kc": {
+          "type": "heading",
+          "settings": {
+            "heading": "Maxi designer furniture, made for every home",
+            "heading_size": "h1",
+            "heading_highlight_style": "none"
+          }
+        },
+        "text_epYgNk": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We think beautiful homes should be accessible to everyone. That’s why we’re committed to bringing you modern furniture at affordable prices, providing rattan sets, sofas, dining tables and more that are big on style, and even bigger on comfort.<\/p>",
+            "text_size": "text-base"
+          }
+        }
+      },
+      "block_order": [
+        "heading_YUi3Kc",
+        "text_epYgNk"
+      ],
+      "name": "t:sections.video-with-text.name",
+      "settings": {
+        "color_scheme": "scheme-inverse",
+        "video": "shopify:\/\/files\/videos\/Website Banner Video  (1).mp4",
+        "video_url": "https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc",
+        "video_ratio": "4\/3",
+        "description": "",
+        "enable_video_autoplay": false,
+        "enable_video_looping": false,
+        "video_placement": "first",
+        "enable_parallax": false,
+        "parallax_direction": "vertical",
+        "text_alignment": "left",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "show_section_divider": false,
+        "divider_width": "fixed",
+        "custom_class": ""
+      }
+    }
+  },
+  "order": [
+    "slideshow_E7drw9",
+    "custom_liquid_dyU6LJ",
+    "custom_content_dxQmWd",
+    "product_tabs_zxhJhx",
+    "collection_list_BYGPwQ",
+    "video_with_text_P4RaYz"
+  ]
+}

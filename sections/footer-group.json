@@ -1,0 +1,83 @@
+{
+  "name": "t:sections.footer.name",
+  "type": "footer",
+  "sections": {
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "menu_DEKGYP": {
+          "type": "menu",
+          "settings": {
+            "block_width": 18,
+            "heading": "About Us",
+            "heading_size": "h4",
+            "menu": "about-us",
+            "open_default": false,
+            "show_divider": false
+          }
+        },
+        "menu_4eCrBB": {
+          "type": "menu",
+          "settings": {
+            "block_width": 18,
+            "heading": "Let Us Help",
+            "heading_size": "h4",
+            "menu": "middle-footer",
+            "open_default": false,
+            "show_divider": false
+          }
+        },
+        "image_text_F3FNhx": {
+          "type": "image_text",
+          "settings": {
+            "block_width": 26,
+            "heading": "Contact Us",
+            "heading_size": "h4",
+            "image_width": 150,
+            "text": "<p><a href=\"mailto:info@furnituremaxi.com\" title=\"mailto:info@furnituremaxi.com\">info@furnituremaxi.com<\/a><\/p><p><a href=\"https:\/\/api.whatsapp.com\/send?phone=442039620016\" target=\"_blank\" title=\"https:\/\/api.whatsapp.com\/send?phone=442039620016\">Live Chat on WhatsApp <br\/>020 3962 0016<\/a><\/p><p>Call us on : 020 3962 0016<\/p><p>Open hours:<br\/>Monday - Friday: 9am-5pm<br\/>Saturday - Sunday: Closed<\/p>",
+            "button_label": "",
+            "button_link": "",
+            "open_default": false,
+            "show_divider": false
+          }
+        },
+        "newsletter_3qCrWc": {
+          "type": "newsletter",
+          "settings": {
+            "block_width": 38,
+            "heading": "CONNECT WITH US",
+            "heading_size": "h2",
+            "newsletter_description": "<p>Subscribe to our newsletter for your chance to win £200 in Furniture Maxi vouchers!<\/p>",
+            "newsletter_term": "<p>By subscribing you agree to the <a href=\"#\">Terms of Use<\/a> & <a href=\"#\">Privacy Policy.<\/a><\/p>",
+            "newsletter_text_alignment": "left",
+            "form_width": 465,
+            "order_first": true
+          }
+        }
+      },
+      "block_order": [
+        "menu_DEKGYP",
+        "menu_4eCrBB",
+        "image_text_F3FNhx",
+        "newsletter_3qCrWc"
+      ],
+      "custom_css": [
+        ".form-control {--color-border: var(--color-field);}"
+      ],
+      "settings": {
+        "color_scheme": "scheme-1",
+        "enable_follow_on_shop": true,
+        "show_social": true,
+        "enable_country_selector": true,
+        "enable_language_selector": false,
+        "payment_enable": true,
+        "footer_bottom_menu": "",
+        "show_section_divider": true,
+        "divider_width": "full"
+      }
+    }
+  },
+  "order": [
+    "footer"
+  ]
+}
